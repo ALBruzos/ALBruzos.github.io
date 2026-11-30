@@ -6,6 +6,8 @@ author_profile: true
 ---
 
 <p>I have had the privilege of presenting my research at <u>60+ international and national conferences</u> across 12+ countries. Below, you’ll find a comprehensive list of these events. If you’re interested in marine contagious cancers, feel free to <a href="https://albruzos.github.io/contact/" target="_blank">reach out</a>. I always do my best to accommodate invitations and events to share and discuss insights about this topic!</p>
+<img src='/images/StatisticsCongresos_AliciaLBruzos.png'>  
+
 {% include toc %}
 
 <img src='/images/Tira_FotosCongresos2_AliciaLBruzos.png'>  
