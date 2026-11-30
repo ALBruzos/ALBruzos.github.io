@@ -18,8 +18,13 @@ author_profile: true
 
 
 
-<i class="fa fa-bell" aria-hidden="true"></i> Invited speaker (8)
+<i class="fa fa-bell" aria-hidden="true"></i> Invited speaker (10)
 =======
+
+[10] <b>YOUMARES 16 "Future Oceans. Science for Resilient Marine Ecosystems"</b>: <a href="https://www.instagram.com/p/DgHrJ8CsXO6/" target="_blank">(link)</a>. Berlin, Germany (30-11-2026-30-11-2026). Title: <i>What happens when cancer stops being an individual disease and becomes an ecological and evolutionary phenomenon?</i>.<br>
+
+[9] <b>ERC grants training session at Marine Research Centre (CIM)</b>: <a href="https://lnkd.in/p/eKpVczVk" target="_blank">(link)</a>. Vigo, Spain (26-11-2026-26-11-2026). Title: <i>My journey to the ERC starting grant Bivalve2bivalve</i>.<br>
+
 [8] <b>It Ma(t)Ters: joint conference for terrestrial and marine microbiology</b>: <a href="https://it-matters.online/index.php/schedule-2026/" target="_blank">(link)</a>. Bremen, Germany (26-05-2026-28-05-2026). Title: <i>Genetics of transmissible cancers in marine bivalves</i>.<br>
 
 [7] <b>3rd Annual Meeting of the Young Belgian Immunology Society</b>: <a href="https://youngbis.be/2026-2/" target="_blank">(yBIS)</a>. Ghent, Belgium (22-04-2026). Title: <i>When cancer turns infectious: insights from marine bivalves</i>.<br>
