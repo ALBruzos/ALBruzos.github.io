@@ -21,13 +21,13 @@ author_profile: true
 <i class="fa fa-bell" aria-hidden="true"></i> Invited speaker (10)
 =======
 
-[10] <b>YOUMARES 16 "Future Oceans. Science for Resilient Marine Ecosystems"</b>: <a href="https://www.instagram.com/p/DgHrJ8CsXO6/" target="_blank">(link)</a>. Berlin, Germany (30-11-2026-30-11-2026). Title: <i>What happens when cancer stops being an individual disease and becomes an ecological and evolutionary phenomenon?</i>.<br>
+[10] <b>YOUMARES 16 "Future Oceans. Science for Resilient Marine Ecosystems"</b>: <a href="https://www.instagram.com/p/DgHrJ8CsXO6/" target="_blank">(link)</a>. Berlin, Germany (30/11/2026). Title: <i>What happens when cancer stops being an individual disease and becomes an ecological and evolutionary phenomenon?</i>.<br>
 
-[9] <b>ERC grants training session at Marine Research Centre (CIM)</b>: <a href="https://lnkd.in/p/eKpVczVk" target="_blank">(link)</a>. Vigo, Spain (26-11-2026-26-11-2026). Title: <i>My journey to the ERC starting grant Bivalve2bivalve</i>.<br>
+[9] <b>ERC grants training session at Marine Research Centre (CIM)</b>: <a href="https://lnkd.in/p/eKpVczVk" target="_blank">(link)</a>. Vigo, Spain (26/11/2026). Title: <i>My journey to the ERC starting grant Bivalve2bivalve</i>.<br>
 
-[8] <b>It Ma(t)Ters: joint conference for terrestrial and marine microbiology</b>: <a href="https://it-matters.online/index.php/schedule-2026/" target="_blank">(link)</a>. Bremen, Germany (26-05-2026-28-05-2026). Title: <i>Genetics of transmissible cancers in marine bivalves</i>.<br>
+[8] <b>It Ma(t)Ters: joint conference for terrestrial and marine microbiology</b>: <a href="https://it-matters.online/index.php/schedule-2026/" target="_blank">(link)</a>. Bremen, Germany (26/05/2026-28/05/2026). Title: <i>Genetics of transmissible cancers in marine bivalves</i>.<br>
 
-[7] <b>3rd Annual Meeting of the Young Belgian Immunology Society</b>: <a href="https://youngbis.be/2026-2/" target="_blank">(yBIS)</a>. Ghent, Belgium (22-04-2026). Title: <i>When cancer turns infectious: insights from marine bivalves</i>.<br>
+[7] <b>3rd Annual Meeting of the Young Belgian Immunology Society</b>: <a href="https://youngbis.be/2026-2/" target="_blank">(yBIS)</a>. Ghent, Belgium (22/04/2026). Title: <i>When cancer turns infectious: insights from marine bivalves</i>.<br>
 
 [6] <b>The European Meeting for PhD students in Evolutionary Biology</b>: <a href="https://sites.google.com/view/empseb30/home?authuser=0" target="_blank">(EMPSEB30)</a>. Milovy, Czech Republic (02/06/2025 - 06/06/2025). Title: <i>Unraveling the evolutionary history of transmissible cancers in bivalves</i>.<br>
 
@@ -115,8 +115,7 @@ Whenever possible, all posters are openly available on my [ResearchGate profile]
 {: .notice}
 <!-- Not presented by me: 1, 4, 6, 7, 8, 13, 16, 17, 20, 21 -->
 
-
-[25] <b>Annual Meeting of the Society for Molecular Biology & Evolution</b>: <a href="https://smbe2025.scimeeting.cn/en/web/index/25070" target="_blank">(SMBE)</a>. Beijing, China (20/07/2025 - 24/07/2025). Poster title: <i>Evolution of marine contagious cancers in cockles characterized by genomic instability</i>. <b><u>Bruzos, A.L.</u></b>; et al. <i class="fa fa-star" aria-hidden="true"></i> <a href="https://www.linkedin.com/feed/update/urn:li:activity:7362123992603803648/" target="_blank">SMBE Young Investigator Travel Award</a> <br> <br>
+[25] <b>Annual Meeting of the Society for Molecular Biology & Evolution</b>: <a href="https://smbe2025.scimeeting.cn/en/web/index/25070" target="_blank">(SMBE)</a>. Beijing, China (20/07/2025 - 24/07/2025). Poster title: <i>Evolution of marine contagious cancers in cockles characterized by genomic instability</i>. <b><u>Bruzos, A.L.</u></b>; et al. <i class="fa fa-star" aria-hidden="true"></i> <a href="https://www.linkedin.com/feed/update/urn:li:activity:7362123992603803648/" target="_blank">SMBE Young Investigator Travel Award</a> <br>
 
 [24] <b>Annual Conference of the MCAA</b>: <a href="https://www.mariecuriealumni.eu/conference-2025" target="_blank">(Marie Curie Alumni Association)</a>. Krakow, Poland (21/03/2025 - 22/03/2025). Poster title: <i>Horizontal transfers and recurrent amplifications shaping mitogenomes in cockle transmissible cancers</i>. <b><u>Bruzos, A.L.</u></b>; Díaz, S.; Détrée, C.; Tubio, J.  <br>
 
@@ -170,8 +169,12 @@ Whenever possible, all posters are openly available on my [ResearchGate profile]
 <img src='/images/Tira_FotosCongresos_AliciaLBruzos.png'>  
 
 
-<i class="fa fa-university" aria-hidden="true"></i> Invited Seminars (9)
+<i class="fa fa-university" aria-hidden="true"></i> Invited Seminars (11)
 =======
+
+[11] <b>Uppsala Evolutionary Biology Center (EBC) - IEG seminar seminars</b>. Uppsala, Sweden (27/11/2026). Title: <i>Evolution of Marine Transmissible Cancers</i>.<br>
+
+[10] <b>SciLifeLab Seminar</b>: <a href="https://www.linkedin.com/feed/update/urn:li:activity:7526976724497227776/" target="_blank">(link)</a>. Stockholm, Sweden (26/11/2026). Title: <i>Ecology and evolution of marine transmissible cancers</i>.<br>
 
 [9] <b>Seminaires BOREA</b>: <a href="https://borea.mnhn.fr/fr/actualit%C3%A9-borea/2-jeunes-chercheures-laboratoire-borea-no%C3%A9mie-coulon-alicia-l-bruzos-r%C3%A9compens%C3%A9es" target="_blank">(Laboratoire de biologie des organismes et des écosystèmes aquatiques)</a>. Caen, France (06/02/2025). Seminar title: <i>De la constitution du dossier à recevoir le Prix Jeunes Talents : résolvez vos doutes !</i> <br>
 
