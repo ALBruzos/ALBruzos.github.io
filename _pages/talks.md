@@ -172,9 +172,9 @@ Whenever possible, all posters are openly available on my [ResearchGate profile]
 <i class="fa fa-university" aria-hidden="true"></i> Invited Seminars (11)
 =======
 
-[11] <b>Uppsala Evolutionary Biology Center (EBC) - IEG seminar seminars</b>. Uppsala, Sweden (27/11/2026). Title: <i>Evolution of Marine Transmissible Cancers</i>.<br>
+[11] <b>Uppsala Evolutionary Biology Center (EBC) - IEG seminar seminars</b>. Uppsala, Sweden (27/11/2026). Seminar title: <i>Evolution of Marine Transmissible Cancers</i>. Invited and organised by Dr. María Cortázar. <br>
 
-[10] <b>SciLifeLab Seminar</b>: <a href="https://www.linkedin.com/feed/update/urn:li:activity:7526976724497227776/" target="_blank">(link)</a>. Stockholm, Sweden (26/11/2026). Title: <i>Ecology and evolution of marine transmissible cancers</i>.<br>
+[10] <b>SciLifeLab Seminar</b>: <a href="https://www.linkedin.com/feed/update/urn:li:activity:7526976724497227776/" target="_blank">(Science for Life Laboratory - Swedish national center for large-scale research)</a>. Stockholm, Sweden (26/11/2026). Seminar title: <i>Ecology and evolution of marine transmissible cancers</i>. Invited and organized by ACES (Asociación de Científicos Españoles en Suecia).<br>
 
 [9] <b>Seminaires BOREA</b>: <a href="https://borea.mnhn.fr/fr/actualit%C3%A9-borea/2-jeunes-chercheures-laboratoire-borea-no%C3%A9mie-coulon-alicia-l-bruzos-r%C3%A9compens%C3%A9es" target="_blank">(Laboratoire de biologie des organismes et des écosystèmes aquatiques)</a>. Caen, France (06/02/2025). Seminar title: <i>De la constitution du dossier à recevoir le Prix Jeunes Talents : résolvez vos doutes !</i> <br>
 
