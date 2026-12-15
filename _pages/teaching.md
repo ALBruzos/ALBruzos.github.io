@@ -52,6 +52,7 @@ I have gained teaching experience at several universities across five countries,
 ### 🎓 Teaching Training & Accreditations
 
 <ul>
+<li><b>2026:</b> <i>Promotionsbetreuungsberechtigung</i>, Fachbereich Biologie Chemie, Universität Bremen, GERMANY.</li>
 <li><b>2026:</b> <i>Profesor Contratado Doctor (PCD) and Profesor Universidad Privada (PUP)</i>, Agencia Nacional de Evaluación de la Calidad de la Acreditación (ANECA), SPAIN. Evaluation panel: Ciencias Experimentales I. Accreditation numbers: PCD-2026-3179 and PUP 2026-3180.</li>
 <li><b>2025:</b> Qualification Section 64 – <i>Maître de conférences</i>, Ministère de l’Enseignement Supérieur, FRANCE.</li>
 <li><b>2025:</b> MSc in University Teaching, Universidad Europea de Madrid (online), SPAIN — 1,500 hours, 60 ECTS. <a href="https://albruzos.github.io/education/">More info about my degrees</a></li>
