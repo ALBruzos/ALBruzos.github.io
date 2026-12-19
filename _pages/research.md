@@ -24,7 +24,8 @@ Ongoing research lines
 - **Host–pathogen coevolution** and immune escape mechanisms.  
 - **Development of diagnostic tools** for detection and monitoring of bivalve neoplasia in natural populations.
 
-
+Our ERC-funded project investigates how host immunity, microbiome interactions and environmental conditions shape the transmission of cancer in marine bivalves.
+[More about the project](https://cordis.europa.eu/project/id/101302423)
 <iframe width="560" height="315" src="https://www.youtube.com/embed/p7sXZ9sHCgk" title="Bivalve2bivalve - ERC Starting Grant" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen> </iframe>
 
 
