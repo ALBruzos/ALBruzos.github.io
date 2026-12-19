@@ -27,6 +27,7 @@ I have consistently secured **competitive fellowships** and **project funding** 
 
 ## <i class="fa fa-user" aria-hidden="true"></i> As a principal investigator  
 
+* **ERC Starting Grant — Bivalve2bivalve: Ecology and evolution of horizontal transmissible cancers in cockles** (awarded 2026; five-year project). _Funder:_ European Research Council (grant agreement no. 101302423). _Institution:_ Max Planck Institute for Marine Microbiology, Germany. _Budget:_ €2,006,562. _My role:_ Principal investigator. _Status: AWARDED._ The project will investigate host immunity, microbiome interactions and environmental factors that govern cancer transmission in cockles. [Cordis website](https://cordis.europa.eu/project/id/101302423).
 * **ONTÓGENIE: Cell-of-origin of cockle transmissible cancers** (2024). _Funder:_ Unité Mixte de Recherche BOREA ([UMR 8067, financement intra-unité](https://borea.mnhn.fr/fr/actualité-borea/aap-‘sud’-‘transversaux’-borea-10-projets-sélectionnés-financés-pour-2024)). _Budget:_ 2.500,00 €. _PI:_ myself. _My role:_ Lead applicant. _Status: CONCLUDED_
 *	**Exploration Fund Grant** (2024). _Funder:_ The Explorers Club. _Budget:_ 5.000,00 USD. _PI:_ myself. _My role:_ Single applicant. _Status: CONCLUDED_
 *	**AquaExcel3.0 Transnational Access grant** (2024). _Funder:_ [AquaExcel3.0 Horizon Europe](https://aquaexcel.eu/), EU. _Institution:_ Centro Ciencias do Mar, PORTUGAL. _Budget:_ 3.942,48€ to cover stay and lab material. _PI:_ myself. _My role:_ Lead applicant (with support of AM Amaral). _Status: CONCLUDED_
