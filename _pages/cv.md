@@ -251,7 +251,7 @@ I have consistently secured **competitive fellowships and project funding** thro
 
 <ul class="fa-ul">
   <li><i class="fa-li fa fa-check-square"></i>6 fellowships/scholarships</li>
-  <li><i class="fa-li fa fa-check-square"></i>5 grants as principal investigator of 20,000 € </li>
+  <li><i class="fa-li fa fa-check-square"></i>6 grants as principal investigator of more than 2 million € </li>
   <li><i class="fa-li fa fa-check-square"></i>4 grants as a collaborator </li>
   <li><i class="fa-li fa fa-check-square"></i>7 travel grants</li>
 </ul>
