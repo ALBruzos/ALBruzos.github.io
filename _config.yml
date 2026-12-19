@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Alicia L. Bruzos"
 title_separator          : "-"
 name                     : &name "albruzos"
-description              : &description "personal description"
+description              : &description "Dr. Alicia L. Bruzos, group leader at the Max Planck Institute for Marine Microbiology. Cancer genomics, evolution and ecology of marine transmissible cancers."
 url                      : https://albruzos.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ALBruzos/ALBruzos.github.io"
@@ -82,13 +82,13 @@ analytics:
 author:
   name             : "Alicia L. Bruzos"
   avatar           : "profile-AliciaLBruzos.jpg"
-  bio              : "Doctor in Molecular Medicine, biologist and bioinformatician | Born in 1993 | Woman in STEM | Citizen of the world born in Spain"
+  bio              : "Group Leader | Minerva Fast Track Fellow | ERC Starting Grant 2026 | Marine transmissible cancers | Doctor in Molecular Medicine | Biologist and bioinformatician | Born in 1993 | Woman in STEM | Citizen of the world born in Spain"
   location         : "Bremen, GERMANY"
   employer         : "Max Planck Institute"
   pubmed           : "https://pubmed.ncbi.nlm.nih.gov/?term=alicia+l+bruzos"
   googlescholar    : "https://scholar.google.es/citations?user=YyKE8DIAAAAJ&hl=en&oi=ao"
   email            : "albruzos@gmail.com"
-  researchgate     :  "https://www.researchgate.net/profile/Alicia-Bruzos"
+  researchgate     : "https://www.researchgate.net/profile/Alicia-Bruzos"
   uri              :
   bitbucket        :
   codepen          :
