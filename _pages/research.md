@@ -19,12 +19,12 @@ Working in bivalves comes with unique challenges as they are not traditional mod
 
 Ongoing research lines
 -------
-<iframe width="200" height="113" src="https://www.youtube.com/watch?v=p7sXZ9sHCgk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 - **Origins and diversity** of transmissible cancers in marine ecosystems.  
 - **Evolutionary consequences** of somatic cell transmission across individuals and species.  
 - **Host–pathogen coevolution** and immune escape mechanisms.  
-- **Development of diagnostic tools** for detection and monitoring of bivalve neoplasia in natural populations.  
+- **Development of diagnostic tools** for detection and monitoring of bivalve neoplasia in natural populations.
+
+<iframe width="200" height="113" src="https://www.youtube.com/watch?v=p7sXZ9sHCgk" title="YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Resources
 -------
