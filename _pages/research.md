@@ -24,7 +24,9 @@ Ongoing research lines
 - **Host–pathogen coevolution** and immune escape mechanisms.  
 - **Development of diagnostic tools** for detection and monitoring of bivalve neoplasia in natural populations.
 
-<iframe width="200" height="113" src="https://www.youtube.com/watch?v=p7sXZ9sHCgk" title="YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/p7sXZ9sHCgk" title="Bivalve2bivalve - ERC Starting Grant" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen> </iframe>
+
 
 Resources
 -------
