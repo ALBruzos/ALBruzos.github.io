@@ -33,8 +33,8 @@ redirect_from:
 Over the last decade, I have built an **international research career** through positions in Spain, the United Kingdom, France, and Germany, and expanded my collaboration network through visiting stays in Portugal, South Korea, Ireland, and the United States.
 {: .notice}
 
-**Junior group leader (Minerva Fast Track fellow)** at [Max Planck Institute for Marine Microbiology](https://mpi-bremen.de/en/Home.html), GERMANY.  
-:   *2025 – ongoing* (up to 4 years)
+**Group leader (Minerva Fast Track fellow, ERC grantee)** at [Max Planck Institute for Marine Microbiology](https://mpi-bremen.de/Page6574.html), GERMANY.  
+:   *2025 – ongoing* (up to 5 years)
 
 **Postdoctoral researcher (MSCA fellow)** at [Université de Caen Normandie](https://www.unicaen.fr/), FRANCE.  
 :   *2023 – 2025* (2 years + 2 months)
@@ -88,6 +88,7 @@ Building on a foundation in **biology and bioinformatics**, my education culmina
 | ------------- | ------------- | ------------- | 
 | **English** | C1 | IELTS certification in July 2021; CAE certification in December 2014 |
 | **French** | B2 | DELF certification in May 2020 |
+| **German** | A2 | Currently studying. No certifications. |
 | **Galician** | C1 | Celga certification in July 2011 |
 | **Spanish** | _native_ | _NA_ |
 
