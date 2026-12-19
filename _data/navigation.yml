@@ -1,31 +1,30 @@
 # main links links
 main:
-  - title: "News"
-    url: /news/
-    
-  - title: "CV"
-    url: /cv/
-    
+  - title: "Lab"
+    url: /lab/
+  - title: "Research"
+    url: /research/
   - title: "Publications"
     url: /publications/
-
   - title: "Funding"
     url: /funding/
-
+  - title: "CV"
+    url: /cv/
   - title: "Awards"
     url: /awards/
-    
-  - title: "Teaching"
-    url: /teaching/  
-
   - title: "Conferences"
     url: /talks/    
-
   #- title: "Skills"
    # url: /skills-certifications/
-    
+  - title: "News"
+    url: /news/
+  - title: "Join us"
+    url: /join-us/
+  - title: "Teaching"
+    url: /teaching/ 
   - title: "Outreach"
     url: /outreach/
-    
   - title: "Media"
     url: /media/
+  - title: "Contact"
+    url: /contact/
