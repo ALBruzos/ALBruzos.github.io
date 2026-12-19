@@ -32,13 +32,14 @@ In September 2022, she graduated _cum laude_ with an international mention from 
 
 Her first postdoctoral experience took place at the internationally renowned _The Francis Crick Institute_ and _University College London_ in the United Kingdom where Alicia enjoyed working at a first-class research institution and from where she keeps two peer-reviewed publications, of which she shares first-authorship on one.
 
+In the next step in her career, she was successful in securing a Marie Skłodowska-Curie (MSCA) fellowship at _Université de Caen Normandie_ in France. She chose this site because of the importance of having the samples right outside the doorstep, which is essential for establishing in-depth experiments and analyses both in the laboratory and in the field. 
+
 
 ## Present and future: a look full of hope
-
-As the next step in her career, she was successful in securing a Marie Skłodowska-Curie (MSCA) fellowship at _Université de Caen Normandie_ in France. She chose this site because of the importance of having the samples right outside the doorstep, which is essential for establishing in-depth experiments and analyses both in the laboratory and in the field. Nowadays, she works in France and is looking forward to the next step in her career.
+In September 2025, she established the [Marine Transmissible Cancers Research Group](/lab/) at the Max Planck Institute for Marine Microbiology in Bremen, Germany. In September 2026, she was awarded an ERC Starting Grant of 2 million Euro for five years for her proposal ["Bivalve2bivalve: Understanding how the host immunity, the microbiome and environmental stressors shape the ecology and evolution of horizontal transmissible cancers in marine bivalves."](https://cordis.europa.eu/project/id/101302423).
 
 Alicia is a scientific woman hard working to build a career on science. Let's see what happens with the next lines of this biography...
 
 
 
-_Last updated:_ Oct 2023
+_Last updated:_ Dec 2026
